@@ -1,6 +1,6 @@
 import os
 
-LINE = "Merge, compress, convert. 54 free PDF and image tools that never leave your browser. fasthan.com"
+LINE = "Merge, split, compress — 54 free tools for whatever is on your screen right now. fasthan.com"
 
 output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(output_dir, exist_ok=True)
