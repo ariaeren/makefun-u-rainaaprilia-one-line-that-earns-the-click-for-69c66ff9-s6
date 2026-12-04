@@ -1,6 +1,6 @@
 import os
 
-LINE = "You just emailed a PDF to yourself. Merge, split, compress instead — 0 uploads, free. fasthan.com"
+LINE = "25MB PDF rejected again? Compress, merge, split — free, 0 uploads, done. fasthan.com"
 
 output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(output_dir, exist_ok=True)
